@@ -1,0 +1,21 @@
+files = {}
+name = "Exercise_2"
+
+try:
+    files[name] = input("enter note lol: ") + "\n"
+    
+    if name not in files:
+        raise FileNotFoundError
+        
+    print("\n--- uhh file content ig ---")
+    print(files[name])
+
+    files[name] += input("enter another for append stuff: ") + "\n"
+    
+    print("\n---updated there we go ---")
+    print(files[name])
+
+except FileNotFoundError:
+    print("Error: File not found.")
+except Exception as e:
+    print(f"Error: {e}")
